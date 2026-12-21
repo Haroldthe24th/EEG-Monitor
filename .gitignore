@@ -1,4 +1,8 @@
-backend/k12546360.ipynb
+k12546360.ipynb
 todo.md
-backend/runs
+runs
+app.py
+model_script.py
+model.html
+model.pdf
 **/.DS_Store
