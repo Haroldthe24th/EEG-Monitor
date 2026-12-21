@@ -21,8 +21,8 @@ Since the dataset is well separated, a compact LSTM structure is able to achieve
 
 | Metric | Score |
 | :--- | :--- |
-| **Best Validation F1** (default threshold) | `0.92` |
-| **Validation FPR @ 99% Recall** | `8.33%%` |
-| **Test Recall** (tuned threshold) | `99%` |
-| **Test Precision** (tuned threshold) | `66%` |
-| **Test F1** (tuned threshold) | `0.79` |
+| **Best Validation F1** | `0.92` |
+| **Validation FPR ** | `8.33%%` |
+| **Test Recall**  | `99%` |
+| **Test Precision** | `66%` |
+| **Test F1**  | `0.79` |
